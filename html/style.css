@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  background: #1f3c88;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #fff;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1f3c88;
+}
+
+/* Skills */
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-grid span {
+  background: #1f3c88;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* Projects */
+.project-card {
+  background: #fff;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card ul {
+  margin: 10px 0 15px 20px;
+}
+
+/* Image Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Contact */
+.contact p {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  background: #1f3c88;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
